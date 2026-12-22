@@ -748,7 +748,7 @@ function _callGemini(prompt, maxTokens, jsonMode) {
     throw new Error('請先在 Config 試算表設定 Gemini API 金鑰！');
   }
 
-  var FALLBACK_MODELS = ['gemma-4-31b-it', 'gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+  var FALLBACK_MODELS = ['gemma-4-31b-it', 'gemini-2.5-flash', 'gemini-2.5-flash-lite'];
   var modelsToTry = [preferred].concat(FALLBACK_MODELS.filter(function(m) { return m !== preferred; }));
 
   var genConfig = { temperature: 0.65, maxOutputTokens: maxTokens || 2048 };
